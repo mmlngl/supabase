@@ -308,6 +308,12 @@ export const GLOBAL_MENU_ITEMS: GlobalMenuItems = [
             level: 'resources',
           },
           {
+            label: 'FAQs',
+            icon: 'support',
+            href: '/guides/resources/faqs' as `/${string}`,
+            level: 'resources',
+          },
+          {
             label: 'Changelog',
             icon: 'changelog',
             hasLightIcon: true,
@@ -3005,7 +3011,10 @@ export const resources: NavMenuConstant = {
   icon: 'resources',
   title: 'Resources',
   url: '/guides/resources',
-  items: [{ name: 'Glossary', url: '/guides/resources/glossary' }],
+  items: [
+    { name: 'Glossary', url: '/guides/resources/glossary' },
+    { name: 'FAQs', url: '/guides/resources/faqs' },
+  ],
 }
 
 export const self_hosting: NavMenuConstant = {
